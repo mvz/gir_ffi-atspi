@@ -15,7 +15,7 @@ group :development, :test do
   gem "minitest", "~> 6.0"
 
   gem "rubocop", "~> 1.76"
-  gem "rubocop-minitest", "~> 0.41.0"
+  gem "rubocop-minitest", "~> 0.42.0"
   gem "rubocop-packaging", "~> 0.6.0"
   gem "rubocop-performance", "~> 1.25"
 
