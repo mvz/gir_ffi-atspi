@@ -2,19 +2,22 @@
 
 source "https://rubygems.org"
 
+# The gem's dependencies are specified in the gemspec
 gemspec
 
-gem "rake", "~> 13.0"
-gem "rake-manifest", "~> 0.2.0"
+group :development, :test do
+  gem "rake", "~> 13.0"
+  gem "rake-manifest", "~> 0.2.0"
 
-gem "aruba", "~> 3.0"
-gem "cucumber", "~> 12.0"
-gem "gir_ffi-gtk", "~> 0.19.0"
-gem "minitest", "~> 6.0"
+  gem "aruba", "~> 3.0"
+  gem "cucumber", "~> 12.0"
+  gem "gir_ffi-gtk", "~> 0.19.0"
+  gem "minitest", "~> 6.0"
 
-gem "rubocop", "~> 1.76"
-gem "rubocop-minitest", "~> 0.41.0"
-gem "rubocop-packaging", "~> 0.6.0"
-gem "rubocop-performance", "~> 1.25"
+  gem "rubocop", "~> 1.76"
+  gem "rubocop-minitest", "~> 0.41.0"
+  gem "rubocop-packaging", "~> 0.6.0"
+  gem "rubocop-performance", "~> 1.25"
 
-gem "simplecov", "~> 1.3"
+  gem "simplecov", "~> 1.3"
+end
